@@ -19,9 +19,9 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
- I am an incoming Ph.D. student of [MMLab](http://mmlab.ie.cuhk.edu.hk/), [the Chinese University of Hong Kong](https://www.cuhk.edu.hk/english/index.html), supervised by Prof. [Tianfan Xue](https://tianfan.info/) and [Dahua Lin](http://dahua.site/). Prior to this, I received my Bachelor's degree at [Harbin Institute of Technology](http://www.hit.edu.cn/). I was also a research intern at [IIIS](https://iiis.tsinghua.edu.cn/) and [Shanghai Qi Zhi Institute](https://www.sqz.ac.cn/), where I was fortunate to be advised by Prof. [Huazhe Xu](http://hxu.rocks/) and Dr. [Zhecheng Yuan](https://gemcollector.github.io/).
+ I am a Ph.D. student of [MMLab](http://mmlab.ie.cuhk.edu.hk/), [the Chinese University of Hong Kong](https://www.cuhk.edu.hk/english/index.html), supervised by Prof. [Tianfan Xue](https://tianfan.info/) and [Dahua Lin](http://dahua.site/). Prior to this, I received my Bachelor's degree at [Harbin Institute of Technology](http://www.hit.edu.cn/). I was also a research intern at [IIIS](https://iiis.tsinghua.edu.cn/) and [Shanghai Qi Zhi Institute](https://www.sqz.ac.cn/), where I was fortunate to be advised by Prof. [Huazhe Xu](http://hxu.rocks/) and Dr. [Zhecheng Yuan](https://gemcollector.github.io/).
 
-I used to participate in competitive programming contests and awarded $5$ gold medals in regional contests.
+<!-- I used to participate in competitive programming contests and awarded $5$ gold medals in regional contests. -->
 
 My current research interests lie in reinforcement learning, robotics and embodied AI. Feel free to contact me.
 
@@ -68,11 +68,13 @@ Yiyang Lu\*, <b>Yufeng Tian\*</b>, Zhecheng Yuan\*, Xianbang Wang, Pu Hua, Zheng
 
 <!-- - [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020** -->
 
+<!--
 # Honors and Awards
 - <i>2025.10</i>. National Scholarship (Top 2%). 
 - <i>2025.05</i>. HIT Top-10 Undergraduate Learners (Top 10 among 30000+ undergrads). 
 - <i>2024.12</i>. Xiaomi Special Scholarship (Top 10 among 30000+ undergrads). 
 - <i>2023.10</i>. National Scholarship (Top 2%). 
+-->
 <!-- - *2023.10* Heilongjiang Outstanding Undergraduate (Top 5%).  -->
 <!-- - *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  -->
 
